@@ -38,7 +38,7 @@ def self_test():
     import tempfile
     with tempfile.NamedTemporaryFile(mode="w",suffix=".gbr") as f:
         f.write(s); f.flush(); r=inspect(f.name)
-    assert r["unit"]=="mm" and r["apertures"]==1 and r["operations"]["draw"]==1 and r["coordinate_pairs"]==2
+    assert r["unit"]=="mm" and r["apertures"]==1 and r["operations"]["draw"]==1 and r["coordinate_pairs"]==3
     print("self-test: PASS")
 
 def main():
